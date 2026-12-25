@@ -103,16 +103,18 @@ The original sample file and downloaded copy produced matching SHA-256 checksums
 These operations were practiced through the MinIO web console.
 
 
+
 ## Project Screenshots
 
 ### 1. MinIO Dashboard
-![MinIO Dashboard](assets/01-minio-dashboard.png)
+![MinIO Dashboard](assets/01-minio-dashboard.png.png)
 
 ### 2. Docker Container Deployment
-![Running MinIO Docker Container](assets/02-docker-container.png)
+![Running MinIO Docker Container](assets/02-docker-container.png.png)
 
 ### 3. SHA-256 Data Integrity Verification
-![Matching SHA-256 Checksums](assets/03-data-integrity.png)
+![Matching SHA-256 Checksums](assets/03-data-integrity.png.png)
+
 
 
 ## Skills Demonstrated
