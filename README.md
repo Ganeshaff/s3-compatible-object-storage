@@ -102,11 +102,18 @@ The original sample file and downloaded copy produced matching SHA-256 checksums
 
 These operations were practiced through the MinIO web console.
 
+
 ## Project Screenshots
 
-Screenshots of the Docker container, MinIO dashboard, bucket, and integrity test were captured locally.
+### 1. MinIO Dashboard
+![MinIO Dashboard](assets/01-minio-dashboard.png)
 
-Sanitized screenshots can be added to this repository later.
+### 2. Docker Container Deployment
+![Running MinIO Docker Container](assets/02-docker-container.png)
+
+### 3. SHA-256 Data Integrity Verification
+![Matching SHA-256 Checksums](assets/03-data-integrity.png)
+
 
 ## Skills Demonstrated
 
