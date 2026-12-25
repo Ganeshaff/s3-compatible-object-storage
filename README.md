@@ -3,7 +3,7 @@
 
 A hands-on Cloud Engineering project demonstrating how to deploy and manage an S3-compatible object storage service using MinIO AIStor, Docker, and Linux.
 
-> This is a local S3-compatible storage project, not an actual AWS S3 deployment.
+> This is a local S3-compatible storage project
 
 ## Project Overview
 
